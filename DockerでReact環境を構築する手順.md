@@ -4,7 +4,7 @@
 
 # 環境構築の手順
 
-## 1．Docker, Nodeのインストール
+## １．Docker, Nodeのインストール
 
 * Dockerのインストール
    * https://www.docker.com/
