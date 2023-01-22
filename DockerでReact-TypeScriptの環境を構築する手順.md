@@ -32,8 +32,8 @@ ENV TZ=Asia/Tokyo
 WORKDIR /usr/src/app
 ```
 
-※ターミナルで「node -v」を実行することでnodeのバージョンを確認できる。バージョンを「FROM node:○○.○○.○」という形で指定する。
-※「ENV LANG=C.UTF-8」は環境変数LANGにC.UTF-8を設定することを意味する。Cは最低限の英語表記を表す。日本語を指定する場合はja_JPだが文字化けを起こすことがある。（参考 https://eng-entrance.com/linux-localization-lang ）
+※ターミナルで「node -v」を実行することでnodeのバージョンを確認できる。バージョンを「FROM node:○○.○○.○」という形で指定する。<br>
+※「ENV LANG=C.UTF-8」は環境変数LANGにC.UTF-8を設定することを意味する。Cは最低限の英語表記を表す。日本語を指定する場合はja_JPだが文字化けを起こすことがある。（参考 https://eng-entrance.com/linux-localization-lang ）<br>
 ※ENV TZ=Asia/Tokyo」はタイムゾーンをAsia/Tokyoに設定する。
 
 * docker-compose.yml
@@ -54,9 +54,9 @@ services:
     tty: true
 ```
 
-※version: '3' はdocker-composeで使用するバージョンを定義している。このバージョンによって、docker-compose.ymlの書き方が異なる。
-※servicesはアプリケーションを動かすための各要素をネストさせて定義する。上記docker-compose.ymlの場合はfrontendというServiceを定義している。（参考 https://qiita.com/yuta-ushijima/items/d3d98177e1b28f736f04 ）
-※commandは「docker-compose up -d」したとき、flontendディレクトリに移動してdevサーバーを起動する
+※version: '3' はdocker-composeで使用するバージョンを定義している。このバージョンによって、docker-compose.ymlの書き方が異なる。<br>
+※servicesはアプリケーションを動かすための各要素をネストさせて定義する。上記docker-compose.ymlの場合はfrontendというServiceを定義している。（参考 https://qiita.com/yuta-ushijima/items/d3d98177e1b28f736f04 ）<br>
+※commandは「docker-compose up -d」したとき、flontendディレクトリに移動してdevサーバーを起動する<br>
 ※ttyはコンテナが起動してすぐ終了してしまうのを防ぐ。
 
 ## ３．ビルド
@@ -80,3 +80,7 @@ docker-compose run --rm frontend sh -c 'npx create-react-app frontend --template
 ```
 docker-compose up -d
 ```
+
+ここまで完了したらWebブラウザで「 http://localhost:3000/ 」へアクセスする。以下のようにReactのページが起動すれば環境構築完了となる。
+
+![image](https://user-images.githubusercontent.com/86753910/213897597-48768a89-40e8-4629-9af6-d085f5e81ffc.png)
