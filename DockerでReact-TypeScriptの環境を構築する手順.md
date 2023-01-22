@@ -75,7 +75,7 @@ docker-compose build
 docker-compose run --rm frontend sh -c 'npx create-react-app frontend --template typescript'
 ```
 
-# ５．コンテナの実行
+## ５．コンテナの実行
 
 ```
 docker-compose up -d
