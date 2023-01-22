@@ -1,12 +1,10 @@
-# DockerでReact環境を構築する手順
-
-## 環境構築のゴール
+# 環境構築のゴールの確認
 
 ![image](https://user-images.githubusercontent.com/86753910/213894529-83b21bea-b82a-4055-9d49-bee19fac7011.png)
 
-## 環境構築の手順
+# 環境構築の手順
 
-### 1．Docker, Nodeのインストール
+## 1．Docker, Nodeのインストール
 
 * Dockerのインストール
    * https://www.docker.com/
@@ -15,7 +13,7 @@
    * https://nodejs.org/ja/download/
    * Dockerで環境構築したり、ライブラリをインストールする為にnodeが必要になる。
 
-## ２.Dockerfile, docker-compose.ymlの作成
+## ２．Dockerfile, docker-compose.ymlの作成
 
 ```
 docker-react-app（プロジェクトフォルダ）
